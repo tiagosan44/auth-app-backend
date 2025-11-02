@@ -1,0 +1,71 @@
+# ---- Java / Maven ----
+/target/
+!.mvn/wrapper/maven-wrapper.jar
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+
+# Compiled classes
+*.class
+
+# Test reports
+/surefire-reports/
+/failsafe-reports/
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Coverage & reports
+/coverage/
+/site/
+jacoco.exec
+*.ec
+*.exec
+
+# ---- IDE files ----
+# IntelliJ IDEA
+/.idea/
+*.iml
+*.iws
+*.ipr
+/out/
+
+# Eclipse
+.project
+.classpath
+.settings/
+.factorypath
+
+# VS Code
+.vscode/
+
+# ---- OS-specific ----
+.DS_Store
+Thumbs.db
+.AppleDouble
+.LSOverride
+Icon?
+
+# ---- Docker / Env files ----
+.env
+.env.*
+*.env
+# local compose overrides
+/docker-compose.override.yml
+
+# ---- Temporary / Misc ----
+*~
+*.swp
+*.swo
+*.tmp
+*.bak
+
+# ---- JetBrains snapshots ----
+IdeaSnapshots/

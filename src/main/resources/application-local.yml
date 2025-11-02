@@ -1,0 +1,14 @@
+spring:
+  jpa:
+    show-sql: true
+
+logging:
+  level:
+    com.example.authapp: DEBUG
+    org.springframework.security: DEBUG
+
+jwt:
+  # In local, you can rely on env var or fallback here if needed
+  secret: ${JWT_SECRET:change_me_local}
+  expiration: ${JWT_EXPIRATION:3600000}
+  refresh-expiration: ${JWT_REFRESH_EXPIRATION:86400000}
